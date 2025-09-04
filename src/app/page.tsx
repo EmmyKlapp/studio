@@ -98,7 +98,7 @@ export default function Home() {
           <div className="inline-flex items-center gap-2 mb-2">
             <Leaf className="h-8 w-8 text-primary" />
             <h1 className="text-4xl font-bold tracking-tight text-primary font-headline">
-              SortWise
+              Make DYEN Clean
             </h1>
           </div>
           <p className="text-lg text-muted-foreground">

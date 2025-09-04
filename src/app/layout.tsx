@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'SortWise',
+  title: 'Make DYEN Clean',
   description: 'An AI assistant to help you sort your waste.',
 };
 
